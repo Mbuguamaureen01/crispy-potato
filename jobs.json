@@ -1,7 +1,568 @@
 {
-  "last_updated": "2026-12-05T22:48:16.164076+00:00",
-  "total_jobs": 98,
+  "last_updated": "2026-12-06T03:32:47.093342+00:00",
+  "total_jobs": 99,
   "jobs": [
+    {
+      "id": "eb597458438c",
+      "title": "Junior Data Scientist",
+      "company": "Seedtag",
+      "location": "Nzalae/ Nzawa locations, Kitui County, Kenya",
+      "salary": "",
+      "url": "https://ke.linkedin.com/jobs/view/junior-data-scientist-at-seedtag-4481598634",
+      "source": "LinkedIn",
+      "posted_date": "2026-12-06T03:31:49Z",
+      "scraped_at": "2026-12-06T03:31:49Z"
+    },
+    {
+      "id": "a232f4d98ebe",
+      "title": "Senior AI Solutions Engineer (m/f/d)",
+      "company": "Finance in Motion",
+      "location": "Nairobi County, Kenya",
+      "salary": "",
+      "url": "https://ke.linkedin.com/jobs/view/senior-ai-solutions-engineer-m-f-d-at-finance-in-motion-4498568792",
+      "source": "LinkedIn",
+      "posted_date": "2026-12-06T03:31:49Z",
+      "scraped_at": "2026-12-06T03:31:49Z"
+    },
+    {
+      "id": "fde7b0d05880",
+      "title": "Junior Data Scientist",
+      "company": "Seedtag",
+      "location": "Nzalae/ Nzawa locations, Kitui County, Kenya",
+      "salary": "",
+      "url": "https://ke.linkedin.com/jobs/view/junior-data-scientist-at-seedtag-4481598634",
+      "source": "LinkedIn",
+      "posted_date": "2026-12-06T03:31:47Z",
+      "scraped_at": "2026-12-06T03:31:47Z"
+    },
+    {
+      "id": "916c1374c3ae",
+      "title": "Software Engineer Intern",
+      "company": "Resonate CX",
+      "location": "Sydney",
+      "salary": "",
+      "url": "https://jobs.swagapp.com/AU/jobs/resonate-solutions-pty-limited-software-engineer-intern-open-to-both-part-time-and-full-time-candidates?src=Linkedin",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "88a02831edaa",
+      "title": "Summer Intern",
+      "company": "Macquarie",
+      "location": "Melbourne, Sydney, Perth, Brisbane",
+      "salary": "",
+      "url": "https://www.macquarie.com/au/en/careers/graduates-and-interns.html",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "8526e0aa4193",
+      "title": "Career Start Program (Network Engineering/SWE)",
+      "company": "Telstra",
+      "location": "Major cities",
+      "salary": "",
+      "url": "https://www.telstra.com.au/careers/students-and-graduates/career-start-internship",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "843a800c1d91",
+      "title": "Summer Intern (Technology stream)",
+      "company": "ANZ",
+      "location": "Major cities",
+      "salary": "",
+      "url": "https://www.anz.com.au/careers/programs/summer-intern/",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "8a2fedcee834",
+      "title": "Summer Internship",
+      "company": "ResMed",
+      "location": "Sydney",
+      "salary": "",
+      "url": "https://resmed.wd3.myworkdayjobs.com/en-US/ResMed_External_Careers/job/Sydney-NSW-Australia/Expression-of-Interest---Summer-Internship-2024-25_JR_032438?q=auearlycareers",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "677faf0a5a02",
+      "title": "Internship",
+      "company": "Optiver",
+      "location": "Sydney",
+      "salary": "",
+      "url": "https://optiver.com/working-at-optiver/internships/",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "dcf36f7a7fed",
+      "title": "STEM Cadetship",
+      "company": "Defence Science & Technology Group",
+      "location": "Major Cities",
+      "salary": "",
+      "url": "https://www.dst.defence.gov.au/careers/student-opportunities/stem-cadetship-program",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "f8a9770f4a3e",
+      "title": "Data & Digital Cadetship",
+      "company": "Australian Government",
+      "location": "Major cities",
+      "salary": "",
+      "url": "https://www.digitalprofession.gov.au/career-development/digital-supported-pathway-programs/data-and-digital-cadet-program",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "495b793948e5",
+      "title": "SWE Intern",
+      "company": "Rheinmetall",
+      "location": "Brisbane",
+      "salary": "",
+      "url": "https://www.rheinmetall.com/en/job/eoi_engineering_internship_program_/612891",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "0eb3d05d1013",
+      "title": "Internship Program",
+      "company": "Philip Morris International (PMI)",
+      "location": "Australia",
+      "salary": "",
+      "url": "https://www.inkompass.global/australia-internship-program",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "4ada621b48e4",
+      "title": "SWE Intern",
+      "company": "CSG",
+      "location": "Brisbane",
+      "salary": "",
+      "url": "https://pages.csgi.com/brisbane-graduate-roles-internships/",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "2d534fd1a220",
+      "title": "Vacation Studentship",
+      "company": "CSIRO",
+      "location": "Australia",
+      "salary": "",
+      "url": "https://www.csiro.au/en/careers/scholarships-student-opportunities/undergraduate-studentships/undergraduate-vacation-studentships",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "7edf0e64b9af",
+      "title": "SWE Intern (Rolling application)",
+      "company": "CalcTree",
+      "location": "Sydney (possibly other locations remote)",
+      "salary": "",
+      "url": "https://app.calctree.com/public/Engineering-Internships-Rolling-basis-wUhzYCtxLj6Ag5PBjC8d66",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "4710a02652d3",
+      "title": "Summer Intern",
+      "company": "NAB",
+      "location": "Sydney, Melbourne, Brisbane & Perth (only certain streams)",
+      "salary": "",
+      "url": "https://www.nab.com.au/about-us/careers/early-careers/summer-intern-program",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "5da24ccf7d2c",
+      "title": "Summer Vacationer",
+      "company": "McGrathNichol",
+      "location": "Sydney",
+      "salary": "",
+      "url": "https://www.mcgrathnicol.com/students/",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "f54dbb7c007d",
+      "title": "Software Engineering Intern",
+      "company": "Freelancer.com",
+      "location": "Sydney",
+      "salary": "",
+      "url": "https://apply.workable.com/freelancer/j/6FF7D94E6E/?utm_source=linkedin.com&src=LinkedIn&src=LinkedIn&utm_source=linkedin.com&gh_src=i5qg2y1&utm_source=linkedin.com",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "55f8351e4a1d",
+      "title": "Engineering Intern",
+      "company": "GHD",
+      "location": "Canberra, NSW (Bega, Nowra, Wagga Wagga & Wollongong)",
+      "salary": "",
+      "url": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/16000?utm_medium=jobboard&utm_source=linkedin",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "d8e6adbb9e64",
+      "title": "Summer Intern (Cyber, Data Science + more)",
+      "company": "CommBank",
+      "location": "Australia-wide",
+      "salary": "",
+      "url": "https://www.commbank.com.au/about-us/careers/graduate-intern-programs.html",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "1ad2b7dee56c",
+      "title": "Advisory Vacationer (Digital & Tech Advisory, Cyber, Risk Advisory)",
+      "company": "BDO",
+      "location": "Australia",
+      "salary": "",
+      "url": "https://www.bdo.com.au/en-au/about/student-careers",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "09c9f504717b",
+      "title": "Vacationer",
+      "company": "Deloitte",
+      "location": "Major cities",
+      "salary": "",
+      "url": "https://www.deloitte.com/au/en/careers/students/summer-vacation-program-careers.html",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "59b9a9c0f481",
+      "title": "Tech Consulting Vacationer (AI, Cybersec, SWE, Platforms etc)",
+      "company": "EY",
+      "location": "Sydney, Melbourne, Canberra, Brisbane, Adelaide, Perth",
+      "salary": "",
+      "url": "https://www.ey.com/en_au/careers/students-apply-here",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "87e4924e73e1",
+      "title": "Engineering Vacationer",
+      "company": "KPMG",
+      "location": "National",
+      "salary": "",
+      "url": "https://jobs.smartrecruiters.com/ni/KPMGAustralia1/020188bd-86c7-457f-89b1-b086b90057ce-2025-technology-digital-engineering-campaign-vacationer?trid=28eb2d6d-65a4-43a6-82d0-20e7caa7ef29",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "54f010eae96c",
+      "title": "SWE Intern",
+      "company": "Airwallex",
+      "location": "Melbourne, Sydney",
+      "salary": "",
+      "url": "https://careers.airwallex.com/job/5af58cf9-341b-4f29-bbf4-2623409d7640/2024-25-software-engineer-intern-program/",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "13b08107fcec",
+      "title": "STEM Summer Vacation Placement",
+      "company": "Defence Science & Technology Group",
+      "location": "Major cities",
+      "salary": "",
+      "url": "https://www.dst.defence.gov.au/careers/student-opportunities/summer-vacation-placement-program",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "e9f2efe2fa19",
+      "title": "Site Reliability Co-Op",
+      "company": "CISCO",
+      "location": "Sydney",
+      "salary": "",
+      "url": "https://jobs.cisco.com/jobs/ProjectDetail/Site-Reliability-Co-Op-Emerging-Talent-Meraki-APJC/1425346",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "39fffd291a13",
+      "title": "Network Support Engineer Intern",
+      "company": "CISCO",
+      "location": "Sydney",
+      "salary": "",
+      "url": "https://jobs.cisco.com/jobs/ProjectDetail/Network-Support-Engineer-Intern-Fall-2024-ETR-Sydney-Meraki/1422337",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "4dcec0c71028",
+      "title": "Students@Work",
+      "company": "UniMelb",
+      "location": "Melbourne",
+      "salary": "",
+      "url": "https://students.unimelb.edu.au/careers/find-a-job/working-on-campus/students@work-internship-program",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "ac5196fe4d1e",
+      "title": "Summer Vacationer",
+      "company": "ARUP",
+      "location": "Major cities",
+      "salary": "",
+      "url": "https://www.arup.com/careers/early-careers/internships/australasia/",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "dd5935b0607d",
+      "title": "Intern (Data Science, Software, Computing, Robotics)",
+      "company": "RioTinto",
+      "location": "Australia",
+      "salary": "",
+      "url": "https://www.riotinto.com/careers/graduates-students",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "b8ebb3fae61d",
+      "title": "IT Summer Intern",
+      "company": "Boeing",
+      "location": "Melbourne, Brisbane, Adelaide",
+      "salary": "",
+      "url": "https://au.prosple.com/graduate-employers/boeing-australia/jobs-internships/it-university-summer-internship",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "62b63d9881b5",
+      "title": "Summer internship",
+      "company": "BAE Systems",
+      "location": "Australia-wide",
+      "salary": "",
+      "url": "https://www.baesystems.com/en-aus/careers/graduate-and-early-careers#1573679801007",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "f5a4815355b8",
+      "title": "Careers page",
+      "company": "",
+      "location": "Fivecast",
+      "salary": "",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/?category=DATA_CENTER_OPERATIONS&category=DEVELOPER_RELATIONS&category=HARDWARE_ENGINEERING&category=INFORMATION_TECHNOLOGY&category=MANUFACTURING_SUPPLY_CHAIN&category=NETWORK_ENGINEERING&category=PRODUCT_MANAGEMENT&category=PROGRAM_MANAGEMENT&category=SOFTWARE_ENGINEERING&category=TECHNICAL_INFRASTRUCTURE_ENGINEERING&category=TECHNICAL_SOLUTIONS&category=TECHNICAL_WRITING&category=USER_EXPERIENCE&jex=ENTRY_LEVEL&employment_type=PART_TIME&employment_type=INTERN&location=Australia",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "4c3d33c0a284",
+      "title": "Student opportunities",
+      "company": "",
+      "location": "Akuna Capital",
+      "salary": "",
+      "url": "https://careers.imc.com/us/en/students",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "a35088c522a0",
+      "title": "Careers page",
+      "company": "",
+      "location": "IMC Trading",
+      "salary": "",
+      "url": "https://www.palantir.com/careers/",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "eb595c67d240",
+      "title": "Careers page",
+      "company": "",
+      "location": "Palantir",
+      "salary": "",
+      "url": "https://www.atlassian.com/company/careers/all-jobs?team=Interns&location=Australia&search=",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "11f970b57c6e",
+      "title": "Careers page",
+      "company": "",
+      "location": "Australiance - Healthtech Startup",
+      "salary": "",
+      "url": "https://jobs.cisco.com/jobs/SearchJobs/intern?21178=%5B214420%5D&21178_format=6020&listFilterMode=1",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "a74618122a75",
+      "title": "Careers page",
+      "company": "",
+      "location": "CISCO",
+      "salary": "",
+      "url": "https://www.jumptrading.com/careers/",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "529aa568addd",
+      "title": "Summer Intern",
+      "company": "Westpac",
+      "location": "Sydney, Melbourne",
+      "salary": "",
+      "url": "https://www.westpac.com.au/about-westpac/careers/pathways/grad-program/summer-intern/",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "6cde2e546e84",
+      "title": "Careers page",
+      "company": "",
+      "location": "Atlassian",
+      "salary": "",
+      "url": "https://australiance.vincere.io/careers/?unit=km&radius=100&page=1&search=1",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "1787bb4051a6",
+      "title": "SWE Intern",
+      "company": "Aurecon",
+      "location": "Sydney",
+      "salary": "",
+      "url": "https://www.aurecongroup.com/careers/early-careers/intern-programme",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "c1b473c4518c",
+      "title": "NAB StarCamp (Bootcamp) & Emerging Tech Talent (Internship Rotations)",
+      "company": "Melbourne",
+      "location": "Must complete StarCamp to access Tech Talent Internship",
+      "salary": "",
+      "url": "https://www.nab.com.au/about-us/careers/early-careers/technology-talent-program",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "39fa055f44a5",
+      "title": "Summer Intern",
+      "company": "UBS",
+      "location": "Sydney, Melbourne, Perth",
+      "salary": "",
+      "url": "https://www.ubs.com/global/en/careers/early-careers/opportunities/summer-internship.html",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "8a1fcfcc54c5",
+      "title": "APAC Intern",
+      "company": "Wellington Management",
+      "location": "Sydney",
+      "salary": "",
+      "url": "https://www.linkedin.com/jobs/view/intern-client-group-apac-at-wellington-management-3871933188/?original_referer=https%3A%2F%2Fwww%2Egoogle%2Ecom%2F&originalSubdomain=au",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "b66910af4b19",
+      "title": "Intern Software Engineer (Testing)",
+      "company": "swipejobs",
+      "location": "Sydney",
+      "salary": "",
+      "url": "https://swipejobs.breezy.hr/p/07fe79726f76-intern-software-engineer-testing",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "ea85bc14c857",
+      "title": "Summer Student Program (Data Analytics Stream)",
+      "company": "Cochlear",
+      "location": "Sydney",
+      "salary": "",
+      "url": "https://www.cochlear.com/au/en/corporate/careers/jobs-at-cochlear/graduates-and-students",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "50927d937b0b",
+      "title": "SWE Intern",
+      "company": "theTradeDesk",
+      "location": "Sydney",
+      "salary": "",
+      "url": "https://careers.thetradedesk.com/early-careers",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "cd0882f9c19c",
+      "title": "SWE Intern",
+      "company": "Resonate Solutions",
+      "location": "Sydney",
+      "salary": "",
+      "url": "https://jobs.swagapp.com/AU/jobs/resonate-solutions-pty-limited-software-engineer-intern-open-to-both-part-time-and-full-time-candidates",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
+    {
+      "id": "dfc6a3e153ec",
+      "title": "Summer Intern (SWE, Data Science, Security)",
+      "company": "Canva",
+      "location": "Sydney",
+      "salary": "",
+      "url": "https://www.canva.com/newsroom/news/a-look-into-early-talent-at-canva/",
+      "source": "GitHub-AusJobs",
+      "posted_date": "2026-12-06T03:31:23Z",
+      "scraped_at": "2026-12-06T03:31:23Z"
+    },
     {
       "id": "14967c31cc56",
       "title": "Junior Data Scientist",
@@ -36,523 +597,6 @@
       "scraped_at": "2026-12-05T22:47:30Z"
     },
     {
-      "id": "677faf0a5a02",
-      "title": "Internship",
-      "company": "Optiver",
-      "location": "Sydney",
-      "salary": "",
-      "url": "https://optiver.com/working-at-optiver/internships/",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "4ada621b48e4",
-      "title": "SWE Intern",
-      "company": "CSG",
-      "location": "Brisbane",
-      "salary": "",
-      "url": "https://pages.csgi.com/brisbane-graduate-roles-internships/",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "0eb3d05d1013",
-      "title": "Internship Program",
-      "company": "Philip Morris International (PMI)",
-      "location": "Australia",
-      "salary": "",
-      "url": "https://www.inkompass.global/australia-internship-program",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "495b793948e5",
-      "title": "SWE Intern",
-      "company": "Rheinmetall",
-      "location": "Brisbane",
-      "salary": "",
-      "url": "https://www.rheinmetall.com/en/job/eoi_engineering_internship_program_/612891",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "f8a9770f4a3e",
-      "title": "Data & Digital Cadetship",
-      "company": "Australian Government",
-      "location": "Major cities",
-      "salary": "",
-      "url": "https://www.digitalprofession.gov.au/career-development/digital-supported-pathway-programs/data-and-digital-cadet-program",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "dcf36f7a7fed",
-      "title": "STEM Cadetship",
-      "company": "Defence Science & Technology Group",
-      "location": "Major Cities",
-      "salary": "",
-      "url": "https://www.dst.defence.gov.au/careers/student-opportunities/stem-cadetship-program",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "843a800c1d91",
-      "title": "Summer Intern (Technology stream)",
-      "company": "ANZ",
-      "location": "Major cities",
-      "salary": "",
-      "url": "https://www.anz.com.au/careers/programs/summer-intern/",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "8a2fedcee834",
-      "title": "Summer Internship",
-      "company": "ResMed",
-      "location": "Sydney",
-      "salary": "",
-      "url": "https://resmed.wd3.myworkdayjobs.com/en-US/ResMed_External_Careers/job/Sydney-NSW-Australia/Expression-of-Interest---Summer-Internship-2024-25_JR_032438?q=auearlycareers",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "8526e0aa4193",
-      "title": "Career Start Program (Network Engineering/SWE)",
-      "company": "Telstra",
-      "location": "Major cities",
-      "salary": "",
-      "url": "https://www.telstra.com.au/careers/students-and-graduates/career-start-internship",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "88a02831edaa",
-      "title": "Summer Intern",
-      "company": "Macquarie",
-      "location": "Melbourne, Sydney, Perth, Brisbane",
-      "salary": "",
-      "url": "https://www.macquarie.com/au/en/careers/graduates-and-interns.html",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "4dcec0c71028",
-      "title": "Students@Work",
-      "company": "UniMelb",
-      "location": "Melbourne",
-      "salary": "",
-      "url": "https://students.unimelb.edu.au/careers/find-a-job/working-on-campus/students@work-internship-program",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "5da24ccf7d2c",
-      "title": "Summer Vacationer",
-      "company": "McGrathNichol",
-      "location": "Sydney",
-      "salary": "",
-      "url": "https://www.mcgrathnicol.com/students/",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "dd5935b0607d",
-      "title": "Intern (Data Science, Software, Computing, Robotics)",
-      "company": "RioTinto",
-      "location": "Australia",
-      "salary": "",
-      "url": "https://www.riotinto.com/careers/graduates-students",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "2d534fd1a220",
-      "title": "Vacation Studentship",
-      "company": "CSIRO",
-      "location": "Australia",
-      "salary": "",
-      "url": "https://www.csiro.au/en/careers/scholarships-student-opportunities/undergraduate-studentships/undergraduate-vacation-studentships",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "916c1374c3ae",
-      "title": "Software Engineer Intern",
-      "company": "Resonate CX",
-      "location": "Sydney",
-      "salary": "",
-      "url": "https://jobs.swagapp.com/AU/jobs/resonate-solutions-pty-limited-software-engineer-intern-open-to-both-part-time-and-full-time-candidates?src=Linkedin",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "ea85bc14c857",
-      "title": "Summer Student Program (Data Analytics Stream)",
-      "company": "Cochlear",
-      "location": "Sydney",
-      "salary": "",
-      "url": "https://www.cochlear.com/au/en/corporate/careers/jobs-at-cochlear/graduates-and-students",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "4710a02652d3",
-      "title": "Summer Intern",
-      "company": "NAB",
-      "location": "Sydney, Melbourne, Brisbane & Perth (only certain streams)",
-      "salary": "",
-      "url": "https://www.nab.com.au/about-us/careers/early-careers/summer-intern-program",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "f54dbb7c007d",
-      "title": "Software Engineering Intern",
-      "company": "Freelancer.com",
-      "location": "Sydney",
-      "salary": "",
-      "url": "https://apply.workable.com/freelancer/j/6FF7D94E6E/?utm_source=linkedin.com&src=LinkedIn&src=LinkedIn&utm_source=linkedin.com&gh_src=i5qg2y1&utm_source=linkedin.com",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "55f8351e4a1d",
-      "title": "Engineering Intern",
-      "company": "GHD",
-      "location": "Canberra, NSW (Bega, Nowra, Wagga Wagga & Wollongong)",
-      "salary": "",
-      "url": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/16000?utm_medium=jobboard&utm_source=linkedin",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "d8e6adbb9e64",
-      "title": "Summer Intern (Cyber, Data Science + more)",
-      "company": "CommBank",
-      "location": "Australia-wide",
-      "salary": "",
-      "url": "https://www.commbank.com.au/about-us/careers/graduate-intern-programs.html",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "ac5196fe4d1e",
-      "title": "Summer Vacationer",
-      "company": "ARUP",
-      "location": "Major cities",
-      "salary": "",
-      "url": "https://www.arup.com/careers/early-careers/internships/australasia/",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "1ad2b7dee56c",
-      "title": "Advisory Vacationer (Digital & Tech Advisory, Cyber, Risk Advisory)",
-      "company": "BDO",
-      "location": "Australia",
-      "salary": "",
-      "url": "https://www.bdo.com.au/en-au/about/student-careers",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "09c9f504717b",
-      "title": "Vacationer",
-      "company": "Deloitte",
-      "location": "Major cities",
-      "salary": "",
-      "url": "https://www.deloitte.com/au/en/careers/students/summer-vacation-program-careers.html",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "59b9a9c0f481",
-      "title": "Tech Consulting Vacationer (AI, Cybersec, SWE, Platforms etc)",
-      "company": "EY",
-      "location": "Sydney, Melbourne, Canberra, Brisbane, Adelaide, Perth",
-      "salary": "",
-      "url": "https://www.ey.com/en_au/careers/students-apply-here",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "87e4924e73e1",
-      "title": "Engineering Vacationer",
-      "company": "KPMG",
-      "location": "National",
-      "salary": "",
-      "url": "https://jobs.smartrecruiters.com/ni/KPMGAustralia1/020188bd-86c7-457f-89b1-b086b90057ce-2025-technology-digital-engineering-campaign-vacationer?trid=28eb2d6d-65a4-43a6-82d0-20e7caa7ef29",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "54f010eae96c",
-      "title": "SWE Intern",
-      "company": "Airwallex",
-      "location": "Melbourne, Sydney",
-      "salary": "",
-      "url": "https://careers.airwallex.com/job/5af58cf9-341b-4f29-bbf4-2623409d7640/2024-25-software-engineer-intern-program/",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "13b08107fcec",
-      "title": "STEM Summer Vacation Placement",
-      "company": "Defence Science & Technology Group",
-      "location": "Major cities",
-      "salary": "",
-      "url": "https://www.dst.defence.gov.au/careers/student-opportunities/summer-vacation-placement-program",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "e9f2efe2fa19",
-      "title": "Site Reliability Co-Op",
-      "company": "CISCO",
-      "location": "Sydney",
-      "salary": "",
-      "url": "https://jobs.cisco.com/jobs/ProjectDetail/Site-Reliability-Co-Op-Emerging-Talent-Meraki-APJC/1425346",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "39fffd291a13",
-      "title": "Network Support Engineer Intern",
-      "company": "CISCO",
-      "location": "Sydney",
-      "salary": "",
-      "url": "https://jobs.cisco.com/jobs/ProjectDetail/Network-Support-Engineer-Intern-Fall-2024-ETR-Sydney-Meraki/1422337",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "62b63d9881b5",
-      "title": "Summer internship",
-      "company": "BAE Systems",
-      "location": "Australia-wide",
-      "salary": "",
-      "url": "https://www.baesystems.com/en-aus/careers/graduate-and-early-careers#1573679801007",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "7edf0e64b9af",
-      "title": "SWE Intern (Rolling application)",
-      "company": "CalcTree",
-      "location": "Sydney (possibly other locations remote)",
-      "salary": "",
-      "url": "https://app.calctree.com/public/Engineering-Internships-Rolling-basis-wUhzYCtxLj6Ag5PBjC8d66",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "b66910af4b19",
-      "title": "Intern Software Engineer (Testing)",
-      "company": "swipejobs",
-      "location": "Sydney",
-      "salary": "",
-      "url": "https://swipejobs.breezy.hr/p/07fe79726f76-intern-software-engineer-testing",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "11f970b57c6e",
-      "title": "Careers page",
-      "company": "",
-      "location": "Australiance - Healthtech Startup",
-      "salary": "",
-      "url": "https://jobs.cisco.com/jobs/SearchJobs/intern?21178=%5B214420%5D&21178_format=6020&listFilterMode=1",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "c1b473c4518c",
-      "title": "NAB StarCamp (Bootcamp) & Emerging Tech Talent (Internship Rotations)",
-      "company": "Melbourne",
-      "location": "Must complete StarCamp to access Tech Talent Internship",
-      "salary": "",
-      "url": "https://www.nab.com.au/about-us/careers/early-careers/technology-talent-program",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "f5a4815355b8",
-      "title": "Careers page",
-      "company": "",
-      "location": "Fivecast",
-      "salary": "",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/?category=DATA_CENTER_OPERATIONS&category=DEVELOPER_RELATIONS&category=HARDWARE_ENGINEERING&category=INFORMATION_TECHNOLOGY&category=MANUFACTURING_SUPPLY_CHAIN&category=NETWORK_ENGINEERING&category=PRODUCT_MANAGEMENT&category=PROGRAM_MANAGEMENT&category=SOFTWARE_ENGINEERING&category=TECHNICAL_INFRASTRUCTURE_ENGINEERING&category=TECHNICAL_SOLUTIONS&category=TECHNICAL_WRITING&category=USER_EXPERIENCE&jex=ENTRY_LEVEL&employment_type=PART_TIME&employment_type=INTERN&location=Australia",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "4c3d33c0a284",
-      "title": "Student opportunities",
-      "company": "",
-      "location": "Akuna Capital",
-      "salary": "",
-      "url": "https://careers.imc.com/us/en/students",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "a35088c522a0",
-      "title": "Careers page",
-      "company": "",
-      "location": "IMC Trading",
-      "salary": "",
-      "url": "https://www.palantir.com/careers/",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "eb595c67d240",
-      "title": "Careers page",
-      "company": "",
-      "location": "Palantir",
-      "salary": "",
-      "url": "https://www.atlassian.com/company/careers/all-jobs?team=Interns&location=Australia&search=",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "6cde2e546e84",
-      "title": "Careers page",
-      "company": "",
-      "location": "Atlassian",
-      "salary": "",
-      "url": "https://australiance.vincere.io/careers/?unit=km&radius=100&page=1&search=1",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "a74618122a75",
-      "title": "Careers page",
-      "company": "",
-      "location": "CISCO",
-      "salary": "",
-      "url": "https://www.jumptrading.com/careers/",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "529aa568addd",
-      "title": "Summer Intern",
-      "company": "Westpac",
-      "location": "Sydney, Melbourne",
-      "salary": "",
-      "url": "https://www.westpac.com.au/about-westpac/careers/pathways/grad-program/summer-intern/",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "b8ebb3fae61d",
-      "title": "IT Summer Intern",
-      "company": "Boeing",
-      "location": "Melbourne, Brisbane, Adelaide",
-      "salary": "",
-      "url": "https://au.prosple.com/graduate-employers/boeing-australia/jobs-internships/it-university-summer-internship",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "1787bb4051a6",
-      "title": "SWE Intern",
-      "company": "Aurecon",
-      "location": "Sydney",
-      "salary": "",
-      "url": "https://www.aurecongroup.com/careers/early-careers/intern-programme",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "39fa055f44a5",
-      "title": "Summer Intern",
-      "company": "UBS",
-      "location": "Sydney, Melbourne, Perth",
-      "salary": "",
-      "url": "https://www.ubs.com/global/en/careers/early-careers/opportunities/summer-internship.html",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "dfc6a3e153ec",
-      "title": "Summer Intern (SWE, Data Science, Security)",
-      "company": "Canva",
-      "location": "Sydney",
-      "salary": "",
-      "url": "https://www.canva.com/newsroom/news/a-look-into-early-talent-at-canva/",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "cd0882f9c19c",
-      "title": "SWE Intern",
-      "company": "Resonate Solutions",
-      "location": "Sydney",
-      "salary": "",
-      "url": "https://jobs.swagapp.com/AU/jobs/resonate-solutions-pty-limited-software-engineer-intern-open-to-both-part-time-and-full-time-candidates",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
-      "id": "50927d937b0b",
-      "title": "SWE Intern",
-      "company": "theTradeDesk",
-      "location": "Sydney",
-      "salary": "",
-      "url": "https://careers.thetradedesk.com/early-careers",
-      "source": "GitHub-AusJobs",
-      "posted_date": "2026-12-05T22:47:13Z",
-      "scraped_at": "2026-12-05T22:47:13Z"
-    },
-    {
       "id": "ddf436b7fdcf",
       "title": "Lead AI & Data Scientist — Hybrid/Remote Ready",
       "company": "Quantium",
@@ -572,18 +616,29 @@
       "url": "https://www.adzuna.com.au/details/5990915526?utm_medium=api&utm_source=3f1b011b",
       "source": "Adzuna-AU",
       "posted_date": "2026-12-05T21:06:59Z",
-      "scraped_at": "2026-12-05T22:47:18Z"
+      "scraped_at": "2026-12-06T03:31:29Z"
     },
     {
-      "id": "0074c4108155",
-      "title": "Junior Data Scientist",
-      "company": "Seedtag",
-      "location": "Nzalae/ Nzawa locations, Kitui County, Kenya",
-      "salary": "",
-      "url": "https://ke.linkedin.com/jobs/view/junior-data-scientist-at-seedtag-4481598634",
-      "source": "LinkedIn",
-      "posted_date": "2026-12-05T16:34:37Z",
-      "scraped_at": "2026-12-05T16:34:37Z"
+      "id": "4a53c8d27e3d",
+      "title": "Platform Engineer III - Remote",
+      "company": "Genesis10",
+      "location": "North Hill, Summit County",
+      "salary": "$228,800 - $262,080",
+      "url": "https://www.adzuna.com/details/5991717663?utm_medium=api&utm_source=3f1b011b",
+      "source": "Adzuna-US",
+      "posted_date": "2026-12-05T19:39:25Z",
+      "scraped_at": "2026-12-06T03:31:34Z"
+    },
+    {
+      "id": "2ef66df0c49d",
+      "title": "Quantitative Analyst - AI Trainer (Remote)",
+      "company": "AfterQuery Experts",
+      "location": "Richmond, Richmond County",
+      "salary": "$111,659 - $111,659",
+      "url": "https://www.adzuna.com/land/ad/5991628125?se=MA0PiyXx8RGaEego3Kh9sA&utm_medium=api&utm_source=3f1b011b&v=7122D00FD91AD2D41B877B260A89D480716C5895",
+      "source": "Adzuna-US",
+      "posted_date": "2026-12-05T18:13:08Z",
+      "scraped_at": "2026-12-06T03:31:37Z"
     },
     {
       "id": "ec02af6770ec",
@@ -592,6 +647,17 @@
       "location": "Nairobi County, Kenya",
       "salary": "",
       "url": "https://ke.linkedin.com/jobs/view/senior-ai-solutions-engineer-m-f-d-at-finance-in-motion-4498568792",
+      "source": "LinkedIn",
+      "posted_date": "2026-12-05T16:34:37Z",
+      "scraped_at": "2026-12-05T16:34:37Z"
+    },
+    {
+      "id": "0074c4108155",
+      "title": "Junior Data Scientist",
+      "company": "Seedtag",
+      "location": "Nzalae/ Nzawa locations, Kitui County, Kenya",
+      "salary": "",
+      "url": "https://ke.linkedin.com/jobs/view/junior-data-scientist-at-seedtag-4481598634",
       "source": "LinkedIn",
       "posted_date": "2026-12-05T16:34:37Z",
       "scraped_at": "2026-12-05T16:34:37Z"
@@ -682,7 +748,7 @@
       "url": "https://www.adzuna.ca/details/5991438523?utm_medium=api&utm_source=3f1b011b",
       "source": "Adzuna-CA",
       "posted_date": "2026-12-05T14:01:22Z",
-      "scraped_at": "2026-12-05T22:47:26Z"
+      "scraped_at": "2026-12-06T03:31:40Z"
     },
     {
       "id": "32c71a9e9d43",
@@ -740,28 +806,6 @@
       "scraped_at": "2026-12-05T22:47:22Z"
     },
     {
-      "id": "99238ca0e8c9",
-      "title": "Senior Director, Site Reliability Engineering - Remote",
-      "company": "Ping Identity",
-      "location": "Trammells, Harris County",
-      "salary": "$280,850 - $280,850",
-      "url": "https://www.adzuna.com/land/ad/5991300509?se=uIkAusnw8RGeBt23hAuzJg&utm_medium=api&utm_source=3f1b011b&v=2C73309FE5AEFA1BB3272D79139522CA9DF42F69",
-      "source": "Adzuna-US",
-      "posted_date": "2026-12-05T11:12:35Z",
-      "scraped_at": "2026-12-05T16:34:22Z"
-    },
-    {
-      "id": "6ec086541d16",
-      "title": "Senior Director, Site Reliability Engineering - Remote",
-      "company": "Ping Identity",
-      "location": "US",
-      "salary": "$218,919 - $218,919",
-      "url": "https://www.adzuna.com/land/ad/5991300517?se=uIkAusnw8RGeBt23hAuzJg&utm_medium=api&utm_source=3f1b011b&v=B72D6D3F2FA0FCC8FD82FAD618D96D1E56719E9B",
-      "source": "Adzuna-US",
-      "posted_date": "2026-12-05T11:12:35Z",
-      "scraped_at": "2026-12-05T16:34:22Z"
-    },
-    {
       "id": "5db5405764c6",
       "title": "Senior Director, Site Reliability Engineering - Remote",
       "company": "Ping Identity",
@@ -784,14 +828,25 @@
       "scraped_at": "2026-12-05T16:34:22Z"
     },
     {
-      "id": "8bc2b81485ce",
+      "id": "99238ca0e8c9",
       "title": "Senior Director, Site Reliability Engineering - Remote",
       "company": "Ping Identity",
-      "location": "Grand Central, Manhattan",
-      "salary": "$317,443 - $317,443",
-      "url": "https://www.adzuna.com/land/ad/5991300328?se=uIkAusnw8RGeBt23hAuzJg&utm_medium=api&utm_source=3f1b011b&v=2918009F2694062D32DB1881072552DEA1F46B2A",
+      "location": "Trammells, Harris County",
+      "salary": "$280,850 - $280,850",
+      "url": "https://www.adzuna.com/land/ad/5991300509?se=uIkAusnw8RGeBt23hAuzJg&utm_medium=api&utm_source=3f1b011b&v=2C73309FE5AEFA1BB3272D79139522CA9DF42F69",
       "source": "Adzuna-US",
-      "posted_date": "2026-12-05T11:12:23Z",
+      "posted_date": "2026-12-05T11:12:35Z",
+      "scraped_at": "2026-12-05T16:34:22Z"
+    },
+    {
+      "id": "6ec086541d16",
+      "title": "Senior Director, Site Reliability Engineering - Remote",
+      "company": "Ping Identity",
+      "location": "US",
+      "salary": "$218,919 - $218,919",
+      "url": "https://www.adzuna.com/land/ad/5991300517?se=uIkAusnw8RGeBt23hAuzJg&utm_medium=api&utm_source=3f1b011b&v=B72D6D3F2FA0FCC8FD82FAD618D96D1E56719E9B",
+      "source": "Adzuna-US",
+      "posted_date": "2026-12-05T11:12:35Z",
       "scraped_at": "2026-12-05T16:34:22Z"
     },
     {
@@ -801,6 +856,17 @@
       "location": "San Diego, San Diego County",
       "salary": "$315,423 - $315,423",
       "url": "https://www.adzuna.com/land/ad/5991300339?se=uIkAusnw8RGeBt23hAuzJg&utm_medium=api&utm_source=3f1b011b&v=2BFA5B6AEEFD3658BF15327A5322CDBE0C49446A",
+      "source": "Adzuna-US",
+      "posted_date": "2026-12-05T11:12:23Z",
+      "scraped_at": "2026-12-05T16:34:22Z"
+    },
+    {
+      "id": "8bc2b81485ce",
+      "title": "Senior Director, Site Reliability Engineering - Remote",
+      "company": "Ping Identity",
+      "location": "Grand Central, Manhattan",
+      "salary": "$317,443 - $317,443",
+      "url": "https://www.adzuna.com/land/ad/5991300328?se=uIkAusnw8RGeBt23hAuzJg&utm_medium=api&utm_source=3f1b011b&v=2918009F2694062D32DB1881072552DEA1F46B2A",
       "source": "Adzuna-US",
       "posted_date": "2026-12-05T11:12:23Z",
       "scraped_at": "2026-12-05T16:34:22Z"
@@ -938,17 +1004,6 @@
       "scraped_at": "2026-12-05T16:34:26Z"
     },
     {
-      "id": "85fd7406f84d",
-      "title": "Senior Agentic Platform Engineer",
-      "company": "Seedtag",
-      "location": "Nzalae/ Nzawa locations, Kitui County, Kenya",
-      "salary": "",
-      "url": "https://ke.linkedin.com/jobs/view/senior-agentic-platform-engineer-at-seedtag-4480513388",
-      "source": "LinkedIn",
-      "posted_date": "2026-12-05T07:39:26Z",
-      "scraped_at": "2026-12-05T07:39:26Z"
-    },
-    {
       "id": "b6676115aa9b",
       "title": "Senior AI Solutions Engineer (m/f/d)",
       "company": "Finance in Motion",
@@ -966,6 +1021,17 @@
       "location": "Nzalae/ Nzawa locations, Kitui County, Kenya",
       "salary": "",
       "url": "https://ke.linkedin.com/jobs/view/junior-data-scientist-at-seedtag-4481598634",
+      "source": "LinkedIn",
+      "posted_date": "2026-12-05T07:39:26Z",
+      "scraped_at": "2026-12-05T07:39:26Z"
+    },
+    {
+      "id": "85fd7406f84d",
+      "title": "Senior Agentic Platform Engineer",
+      "company": "Seedtag",
+      "location": "Nzalae/ Nzawa locations, Kitui County, Kenya",
+      "salary": "",
+      "url": "https://ke.linkedin.com/jobs/view/senior-agentic-platform-engineer-at-seedtag-4480513388",
       "source": "LinkedIn",
       "posted_date": "2026-12-05T07:39:26Z",
       "scraped_at": "2026-12-05T07:39:26Z"
@@ -1001,7 +1067,7 @@
       "url": "https://www.adzuna.ca/details/5990953909?utm_medium=api&utm_source=3f1b011b",
       "source": "Adzuna-CA",
       "posted_date": "2026-12-05T05:29:52Z",
-      "scraped_at": "2026-12-05T22:47:29Z"
+      "scraped_at": "2026-12-06T03:31:45Z"
     },
     {
       "id": "38debecc933f",
@@ -1012,7 +1078,7 @@
       "url": "https://www.adzuna.ca/details/5990922960?utm_medium=api&utm_source=3f1b011b",
       "source": "Adzuna-CA",
       "posted_date": "2026-12-05T05:13:02Z",
-      "scraped_at": "2026-12-05T22:47:28Z"
+      "scraped_at": "2026-12-06T03:31:43Z"
     },
     {
       "id": "4d785e728205",
@@ -1023,62 +1089,7 @@
       "url": "https://www.adzuna.com.au/details/5989802133?utm_medium=api&utm_source=3f1b011b",
       "source": "Adzuna-AU",
       "posted_date": "2026-12-05T03:50:44Z",
-      "scraped_at": "2026-12-05T22:47:15Z"
-    },
-    {
-      "id": "4b9c0f2ffb6e",
-      "title": "Senior Software Engineer, Remote - Contract",
-      "company": "Xperteez Technology",
-      "location": "International, King County",
-      "salary": "$166,400 - $249,600",
-      "url": "https://www.adzuna.com/details/5990729115?utm_medium=api&utm_source=3f1b011b",
-      "source": "Adzuna-US",
-      "posted_date": "2026-12-05T02:15:26Z",
-      "scraped_at": "2026-12-05T07:39:02Z"
-    },
-    {
-      "id": "f771003d23aa",
-      "title": "Platform Engineer III - Remote",
-      "company": "Genesis10",
-      "location": "North Hill, Summit County",
-      "salary": "$228,800 - $262,080",
-      "url": "https://www.adzuna.com/details/5990683553?utm_medium=api&utm_source=3f1b011b",
-      "source": "Adzuna-US",
-      "posted_date": "2026-12-05T01:36:02Z",
-      "scraped_at": "2026-12-05T07:39:01Z"
-    },
-    {
-      "id": "549681bf47cd",
-      "title": "Senior Agentic Platform Engineer",
-      "company": "Seedtag",
-      "location": "Nzalae/ Nzawa locations, Kitui County, Kenya",
-      "salary": "",
-      "url": "https://ke.linkedin.com/jobs/view/senior-agentic-platform-engineer-at-seedtag-4480513388",
-      "source": "LinkedIn",
-      "posted_date": "2026-12-05T00:12:36Z",
-      "scraped_at": "2026-12-05T00:12:36Z"
-    },
-    {
-      "id": "8e8265447431",
-      "title": "Senior AI Solutions Engineer (m/f/d)",
-      "company": "Finance in Motion",
-      "location": "Nairobi County, Kenya",
-      "salary": "",
-      "url": "https://ke.linkedin.com/jobs/view/senior-ai-solutions-engineer-m-f-d-at-finance-in-motion-4498568792",
-      "source": "LinkedIn",
-      "posted_date": "2026-12-05T00:12:36Z",
-      "scraped_at": "2026-12-05T00:12:36Z"
-    },
-    {
-      "id": "7e613a7814eb",
-      "title": "Junior Data Scientist",
-      "company": "Seedtag",
-      "location": "Nzalae/ Nzawa locations, Kitui County, Kenya",
-      "salary": "",
-      "url": "https://ke.linkedin.com/jobs/view/junior-data-scientist-at-seedtag-4481598634",
-      "source": "LinkedIn",
-      "posted_date": "2026-12-05T00:12:36Z",
-      "scraped_at": "2026-12-05T00:12:36Z"
+      "scraped_at": "2026-12-06T03:31:25Z"
     }
   ]
 }
